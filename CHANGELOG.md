@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-12-04
 
 - The toolbar fits the default window again (it covered the CQ zones and QO-100 tabs);
   the default window is a little larger and the search box narrows with the window
