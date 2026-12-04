@@ -21,6 +21,16 @@ pub struct Entity {
     pub prefixes: Vec<String>,
 }
 
+/// Folder for the settings file and the Club Log cache: `DXCC_EXPLORER_DATA` if
+/// set (a portable copy, or a separate test profile), else the system's place
+/// (%APPDATA%\dxcc-explorer\data on Windows, ~/.local/share/dxcc-explorer on Linux).
+pub fn storage_dir() -> Option<std::path::PathBuf> {
+    match std::env::var_os("DXCC_EXPLORER_DATA") {
+        Some(d) if !d.is_empty() => Some(std::path::PathBuf::from(d)),
+        _ => eframe::storage_dir("dxcc-explorer"),
+    }
+}
+
 pub fn load_entities() -> Vec<Entity> {
     let mut v: Vec<Entity> =
         serde_json::from_str(include_str!("../data/entities.json")).expect("entities.json");

@@ -75,7 +75,7 @@ fn civil_date(secs: u64) -> String {
 }
 
 pub fn cache_path() -> Option<PathBuf> {
-    eframe::storage_dir("dxcc-explorer").map(|d| d.join("clublog.json"))
+    crate::data::storage_dir().map(|d| d.join("clublog.json"))
 }
 
 pub fn load_cache() -> Option<ClubLogData> {

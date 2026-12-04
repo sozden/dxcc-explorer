@@ -20,9 +20,13 @@ fn main() -> eframe::Result {
     let viewport = eframe::egui::ViewportBuilder::default()
         .with_title("DXCC Explorer")
         .with_app_id("dxcc-explorer")
-        .with_inner_size([1360.0, 820.0])
+        .with_inner_size([1500.0, 880.0])
         .with_min_inner_size([900.0, 560.0])
         .with_icon(icon());
-    let options = eframe::NativeOptions { viewport, ..Default::default() };
+    let options = eframe::NativeOptions {
+        viewport,
+        persistence_path: data::storage_dir().map(|d| d.join("app.ron")),
+        ..Default::default()
+    };
     eframe::run_native("DXCC Explorer", options, Box::new(|cc| Ok(Box::new(app::App::new(cc)))))
 }

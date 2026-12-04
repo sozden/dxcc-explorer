@@ -4,6 +4,12 @@
 
 Open-source DXCC atlas for radio amateurs, written in Rust (egui). By TA4SO.
 
+![Most Wanted layer, the list sorted by rank and the card of Bouvet](docs/most-wanted.png)
+
+| QO-100 DXCC layer | Atlas theme, continents |
+|---|---|
+| ![QO-100 DXCC layer](docs/qo100.png) | ![Atlas theme](docs/atlas.png) |
+
 - All 340 current DXCC entities with prefix, continent, CQ/ITU zone, position and UTC offset
 - Zoomable, pannable world map (mouse wheel / drag / double-click), works offline
 - Load your own ADIF log and see worked / confirmed (LoTW or paper QSL) / needed entities,
@@ -56,6 +62,12 @@ programs are not code-signed, so SmartScreen may ask once ("More info" › "Run 
 cargo run --release
 cargo run --release -- path/to/log.adi     # open a log directly
 ```
+
+## Settings folder
+
+Settings and the Club Log cache are kept in `%APPDATA%\dxcc-explorer\data` (Windows) or
+`~/.local/share/dxcc-explorer` (Linux). Set the environment variable `DXCC_EXPLORER_DATA` to
+another folder to use a separate profile there, for example a portable copy on a USB stick.
 
 ## Adding a language
 

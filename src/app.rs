@@ -485,7 +485,7 @@ impl App {
             let r = ui.add(
                 egui::TextEdit::singleline(&mut self.search)
                     .hint_text(self.i18n.t("toolbar.search").to_string())
-                    .desired_width(280.0),
+                    .desired_width((ui.available_width() * 0.14).clamp(150.0, 280.0)),
             );
             if r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 if let Some(&first) = self.filtered().first() {
@@ -623,16 +623,6 @@ impl App {
                 let y = rect.center().y;
                 p.circle_filled(egui::pos2(rect.left() + 10.0, y), 4.0, dot);
                 p.text(egui::pos2(rect.left() + 22.0, y), Align2::LEFT_CENTER, &e.prefix, FontId::monospace(14.0), self.pal.text);
-                let name_x = rect.left() + 82.0;
-                let max_w = rect.right() - 30.0 - name_x;
-                let mut job = egui::text::LayoutJob::single_section(
-                    self.names[i].clone(),
-                    egui::TextFormat::simple(FontId::proportional(15.0), self.pal.text),
-                );
-                job.wrap = egui::text::TextWrapping::truncate_at_width(max_w.max(20.0));
-                let galley = p.layout_job(job);
-                let row = galley.rows.first().map(|r| r.size.y).unwrap_or(14.0);
-                p.galley(egui::pos2(name_x, y - row / 2.0), galley, self.pal.text);
                 let right = match (self.settings.sort, self.rank(i)) {
                     (ListSort::Rank, Some(r)) => format!("#{r}"),
                     // QO-100 layer: the year of the latest QSO through the satellite
@@ -642,6 +632,17 @@ impl App {
                     },
                     _ => e.continent.clone(),
                 };
+                let name_x = rect.left() + 82.0;
+                let right_w = p.layout_no_wrap(right.clone(), FontId::proportional(12.5), self.pal.dim).size().x;
+                let max_w = rect.right() - 6.0 - right_w - 8.0 - name_x;
+                let mut job = egui::text::LayoutJob::single_section(
+                    self.names[i].clone(),
+                    egui::TextFormat::simple(FontId::proportional(15.0), self.pal.text),
+                );
+                job.wrap = egui::text::TextWrapping::truncate_at_width(max_w.max(20.0));
+                let galley = p.layout_job(job);
+                let row = galley.rows.first().map(|r| r.size.y).unwrap_or(14.0);
+                p.galley(egui::pos2(name_x, y - row / 2.0), galley, self.pal.text);
                 p.text(egui::pos2(rect.right() - 6.0, y), Align2::RIGHT_CENTER, right, FontId::proportional(12.5), self.pal.dim);
                 if resp.clicked() {
                     clicked = Some(i);

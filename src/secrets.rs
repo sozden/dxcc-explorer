@@ -38,7 +38,7 @@ mod file {
     use std::path::PathBuf;
 
     fn path() -> Option<PathBuf> {
-        eframe::storage_dir(SERVICE).map(|d| d.join(ACCOUNT))
+        crate::data::storage_dir().map(|d| d.join(ACCOUNT))
     }
 
     pub fn load() -> Option<String> {

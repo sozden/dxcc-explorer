@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- The toolbar fits the default window again (it covered the CQ zones and QO-100 tabs);
+  the default window is a little larger and the search box narrows with the window
+- Long entity names in the list no longer run into the year on the QO-100 layer
+- `DXCC_EXPLORER_DATA` environment variable: keep settings and cache in another folder
+- Screenshots in the README
+
 ## 0.1.0 — 2026-12-04
 
 First release.
