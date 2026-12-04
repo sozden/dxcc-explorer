@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/icon.png" width="200" alt="DXCC Explorer logo"></p>
 
+<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+
 # DXCC Explorer
 
 Open-source DXCC atlas for radio amateurs, written in Rust (egui). By TA4SO.
@@ -23,7 +25,6 @@ Open-source DXCC atlas for radio amateurs, written in Rust (egui). By TA4SO.
   (17 entities have no Turkish article; their summaries are translated from English and marked as such)
 - The flag of every entity (from Wikimedia Commons); disputed areas (Spratly, Scarborough Reef, Western Sahara) have none
 - English user interface, Turkish included; more languages can be added without recompiling
-
 - Club Log **Most Wanted** rank (map layer, list sorted by rank, rank on the entity card),
   QSOs per year for every entity and the last active year
 
@@ -35,7 +36,8 @@ callsign, both entered under Settings. The program uses only Club Log's current 
 
 - every request carries `User-Agent: DXCC-Explorer/<version> (<your callsign>)`
 - the token is kept in the system credential store (Windows Credential Manager, macOS
-  Keychain), never in the settings file; the program itself contains no token
+  Keychain, GNOME Keyring / KWallet on Linux), never in the settings file; the program
+  itself contains no token
 - data is downloaded on your computer about once a month and cached there; it is not
   shipped with the program
 - after HTTP 429 the program waits the whole `Retry-After` time; after 401/403/404/409/422
