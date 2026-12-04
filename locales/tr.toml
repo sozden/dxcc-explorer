@@ -1,0 +1,124 @@
+# DXCC Explorer — Türkçe
+
+[language]
+name = "Türkçe"
+
+[toolbar]
+search = "Ön ek veya ülke ara (ör. 3Y/B, Bouvet)"
+load_adif = "ADIF yükle…"
+theme = "Tema"
+language = "Dil"
+settings = "Ayarlar"
+locator = "Lokatörüm"
+locator_hint = "ör. KM47"
+reset_view = "Tüm dünya"
+about = "Hakkında"
+
+[layer]
+mw = "Most Wanted"
+status = "Durumum"
+continent = "Kıtalar"
+cq = "CQ bölgeleri"
+qo100 = "QO-100 DXCC"
+
+[theme]
+night = "Gece haritası"
+atlas = "Atlas"
+dashboard = "Pano"
+amber = "Most Wanted (kehribar)"
+
+[list]
+sort_az = "A–Z"
+sort_mw = "Sıraya göre"
+all = "Tümü"
+needed = "Eksik"
+worked = "Çalışılan"
+confirmed = "Onaylı"
+count = "{n} ülke"
+
+[status]
+confirmed = "Onaylı"
+worked = "Çalışılmış"
+needed = "Eksik"
+no_log = "Kütük yüklenmedi"
+
+[card]
+translated = "İngilizce Wikipedia makalesinden çevrildi."
+flag = "Bayrak"
+loading = "indiriliyor…"
+need_token = "çağrı işaretin ve Club Log API token'ın gerekir (Ayarlar)"
+years_ago = "{n} yıl önce"
+this_year = "bu yıl"
+last_activity_hint = "Club Log'da en az {n} QSO olan son yıl"
+mw_source = "Kaynak: Club Log"
+none = "Haritada ya da listede bir ülkeye tıkla."
+adif = "DXCC #"
+continent = "Kıta"
+cq_itu = "CQ / ITU bölgesi"
+position = "Konum"
+utc = "UTC farkı"
+distance = "{loc} lokatörüne uzaklık"
+prefixes = "Ön ekler"
+my_log = "Kütüğüm"
+qsos = "QSO"
+bands = "Bantlar"
+modes = "Modlar"
+first_last = "İlk / son QSO"
+most_wanted = "Most Wanted sırası"
+last_activity = "Son aktivasyon"
+not_loaded = "henüz yüklenmedi"
+summary = "Bu ülke hakkında"
+no_summary = "Bu ülke için Wikipedia özeti yok."
+in_english = "Türkçe maddesi yok — İngilizce madde gösteriliyor."
+source = "Kaynak:"
+
+[bar]
+dxcc = "DXCC: {worked} çalışılan / {confirmed} onaylı / 340"
+qo100 = "QO-100 DXCC: {worked} çalışılan / {confirmed} onaylı / {total}"
+qsos = "{n} QSO"
+unknown = "{n} QSO'nun ülkesi bulunamadı"
+zoom = "Yakınlaştırma {z}×"
+loaded = "{file} yüklendi"
+load_error = "{file} okunamadı: {err}"
+
+[clublog]
+callsign = "Çağrı işaretin"
+callsign_hint = "ör. TA4SO"
+callsign_help = "Club Log her istekte token sahibinin çağrı işaretini ister."
+need_setup = "Club Log verisini indirmek için çağrı işaretini ve Club Log API token'ını gir."
+refused = "Club Log isteği reddetti (HTTP {code})."
+refused_wait = "Club Log son isteği reddetti; yeniden denemek için çağrı işaretini ya da token'ı değiştir."
+rate_limited = "Club Log beklememizi istedi; {min} dk sonra yeniden dene."
+token_store_error = "Token kimlik bilgisi deposuna kaydedilemedi: {err}"
+token = "Club Log API token'ı"
+token_help = "Club Log › Settings › API sayfasında oluşturulur. Ayar dosyasında değil, sistemin kimlik bilgisi deposunda (Windows Kimlik Bilgileri Yöneticisi) saklanır."
+get_token = "Club Log token sayfasını aç"
+update = "Club Log verisini güncelle"
+updated = "Club Log verisi: {date}"
+updating = "Club Log verisi indiriliyor…"
+bad_token = "Club Log token'ı kabul etmedi."
+error = "Club Log indirmesi başarısız: {err}"
+activity_error = "aktivite verisi okunamadı: {err}"
+[qo100]
+not_listed = "QO-100 DXCC listesinde yok (uydunun kapsama alanı dışında)."
+contacted = "QO-100 üzerinden QSO yapılmış"
+not_contacted = "QO-100 üzerinden henüz QSO yok"
+first_last = "İlk QSO {first} · son QSO {last}"
+mine = "QO-100 QSO'larım: {n} · {status} · son {last}"
+mine_none = "Kütüğümde QO-100 üzerinden henüz yok."
+legend_contacted = "QO-100'de QSO yapılmış"
+legend_not_contacted = "Henüz QO-100 QSO'su yok"
+legend_outside = "Listede değil"
+
+[mode]
+all = "Tüm modlar"
+cw = "CW"
+phone = "SSB"
+data = "Dijital"
+help = "Kütüğünden yalnızca bu mod grubundaki QSO'ları sayar. SSB'ye AM, FM ve dijital ses de dahildir; Dijital: FT8, FT4, RTTY, PSK, JT65 ve diğer veri modları."
+
+[about]
+title = "DXCC Explorer hakkında"
+text = "Amatör telsizciler için açık kaynak DXCC atlası. GPL-3.0-or-later lisanslıdır."
+data = "Harita: Natural Earth (kamu malı). Ülkeler ve ön ekler: AD1C country files (country-files.com). Özetler: Wikipedia (CC BY-SA 4.0); adlar: Wikidata (CC0). Most Wanted: Club Log (clublog.org). Bayraklar: Wikimedia Commons (çoğu kamu malı; lisans her kartta yazar). QO-100 DXCC listesi: QO-100 Dx Club (qo100dx.club)."
+close = "Kapat"

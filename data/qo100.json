@@ -1,0 +1,1670 @@
+{
+"source": "https://qo100dx.club/dxcc-entities",
+"fetched": "2026-12-04",
+"entities": [
+{
+"adif": 263,
+"prefix": "PA",
+"name": "NETHERLANDS",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 223,
+"prefix": "G",
+"name": "ENGLAND",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 230,
+"prefix": "DL",
+"name": "FEDERAL REPUBLIC OF GERMANY",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 227,
+"prefix": "F",
+"name": "FRANCE",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 221,
+"prefix": "OZ",
+"name": "DENMARK",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-11-29"
+},
+{
+"adif": 265,
+"prefix": "GI",
+"name": "NORTHERN IRELAND",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-11-26"
+},
+{
+"adif": 206,
+"prefix": "OE",
+"name": "AUSTRIA",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 248,
+"prefix": "I",
+"name": "ITALY",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 209,
+"prefix": "ON",
+"name": "BELGIUM",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 224,
+"prefix": "OH",
+"name": "FINLAND",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 269,
+"prefix": "SP",
+"name": "POLAND",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-12-03"
+},
+{
+"adif": 52,
+"prefix": "ES",
+"name": "ESTONIA",
+"contacted": true,
+"first": "2019-02-12",
+"last": "2026-08-30"
+},
+{
+"adif": 108,
+"prefix": "PY",
+"name": "BRAZIL",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 215,
+"prefix": "5B",
+"name": "CYPRUS",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-11-23"
+},
+{
+"adif": 287,
+"prefix": "HB",
+"name": "SWITZERLAND",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 497,
+"prefix": "9A",
+"name": "CROATIA",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 279,
+"prefix": "GM",
+"name": "SCOTLAND",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-11-29"
+},
+{
+"adif": 212,
+"prefix": "LZ",
+"name": "BULGARIA",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 499,
+"prefix": "S5",
+"name": "SLOVENIA",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 54,
+"prefix": "UA",
+"name": "EUROPEAN RUSSIA",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-12-03"
+},
+{
+"adif": 294,
+"prefix": "GW",
+"name": "WALES",
+"contacted": true,
+"first": "2019-02-13",
+"last": "2026-11-14"
+},
+{
+"adif": 376,
+"prefix": "A7",
+"name": "QATAR",
+"contacted": true,
+"first": "2019-02-14",
+"last": "2026-11-16"
+},
+{
+"adif": 281,
+"prefix": "EA",
+"name": "SPAIN",
+"contacted": true,
+"first": "2019-02-14",
+"last": "2026-12-03"
+},
+{
+"adif": 146,
+"prefix": "LY",
+"name": "LITHUANIA",
+"contacted": true,
+"first": "2019-02-15",
+"last": "2026-11-30"
+},
+{
+"adif": 272,
+"prefix": "CT",
+"name": "PORTUGAL",
+"contacted": true,
+"first": "2019-02-15",
+"last": "2026-12-02"
+},
+{
+"adif": 302,
+"prefix": "S0",
+"name": "WESTERN SAHARA",
+"contacted": true,
+"first": "2019-02-15",
+"last": "2026-07-25"
+},
+{
+"adif": 106,
+"prefix": "GU",
+"name": "GUERNSEY",
+"contacted": true,
+"first": "2019-02-15",
+"last": "2026-11-25"
+},
+{
+"adif": 462,
+"prefix": "ZS",
+"name": "REPUBLIC OF SOUTH AFRICA",
+"contacted": true,
+"first": "2019-02-16",
+"last": "2026-12-03"
+},
+{
+"adif": 284,
+"prefix": "SM",
+"name": "SWEDEN",
+"contacted": true,
+"first": "2019-02-16",
+"last": "2026-12-02"
+},
+{
+"adif": 503,
+"prefix": "OK",
+"name": "CZECH REPUBLIC",
+"contacted": true,
+"first": "2019-02-16",
+"last": "2026-12-04"
+},
+{
+"adif": 236,
+"prefix": "SV",
+"name": "GREECE",
+"contacted": true,
+"first": "2019-02-17",
+"last": "2026-12-03"
+},
+{
+"adif": 390,
+"prefix": "TA",
+"name": "TURKEY",
+"contacted": true,
+"first": "2019-02-18",
+"last": "2026-11-30"
+},
+{
+"adif": 165,
+"prefix": "3B8",
+"name": "MAURITIUS ISLAND",
+"contacted": true,
+"first": "2019-02-19",
+"last": "2026-12-01"
+},
+{
+"adif": 254,
+"prefix": "LX",
+"name": "LUXEMBOURG",
+"contacted": true,
+"first": "2019-02-20",
+"last": "2026-11-22"
+},
+{
+"adif": 391,
+"prefix": "A6",
+"name": "UNITED ARAB EMIRATES",
+"contacted": true,
+"first": "2019-02-23",
+"last": "2026-11-28"
+},
+{
+"adif": 504,
+"prefix": "OM",
+"name": "SLOVAK REPUBLIC",
+"contacted": true,
+"first": "2019-02-23",
+"last": "2026-12-02"
+},
+{
+"adif": 130,
+"prefix": "UN",
+"name": "KAZAKHSTAN",
+"contacted": true,
+"first": "2019-02-23",
+"last": "2026-12-02"
+},
+{
+"adif": 318,
+"prefix": "BY",
+"name": "CHINA",
+"contacted": true,
+"first": "2019-02-24",
+"last": "2026-11-26"
+},
+{
+"adif": 266,
+"prefix": "LA",
+"name": "NORWAY",
+"contacted": true,
+"first": "2019-02-25",
+"last": "2026-11-30"
+},
+{
+"adif": 239,
+"prefix": "HA",
+"name": "HUNGARY",
+"contacted": true,
+"first": "2019-02-25",
+"last": "2026-12-03"
+},
+{
+"adif": 27,
+"prefix": "EU",
+"name": "BELARUS",
+"contacted": true,
+"first": "2019-02-27",
+"last": "2026-12-03"
+},
+{
+"adif": 203,
+"prefix": "C31",
+"name": "ANDORRA",
+"contacted": true,
+"first": "2019-03-02",
+"last": "2025-08-10"
+},
+{
+"adif": 245,
+"prefix": "EI",
+"name": "IRELAND",
+"contacted": true,
+"first": "2019-03-03",
+"last": "2026-11-30"
+},
+{
+"adif": 275,
+"prefix": "YO",
+"name": "ROMANIA",
+"contacted": true,
+"first": "2019-03-04",
+"last": "2026-12-03"
+},
+{
+"adif": 336,
+"prefix": "4X",
+"name": "ISRAEL",
+"contacted": true,
+"first": "2019-03-04",
+"last": "2026-12-03"
+},
+{
+"adif": 327,
+"prefix": "YB",
+"name": "INDONESIA",
+"contacted": true,
+"first": "2019-03-06",
+"last": "2026-11-29"
+},
+{
+"adif": 387,
+"prefix": "HS",
+"name": "THAILAND",
+"contacted": true,
+"first": "2019-03-09",
+"last": "2026-01-10"
+},
+{
+"adif": 466,
+"prefix": "ST",
+"name": "SUDAN",
+"contacted": true,
+"first": "2019-03-10",
+"last": "2025-10-08"
+},
+{
+"adif": 288,
+"prefix": "UR",
+"name": "UKRAINE",
+"contacted": true,
+"first": "2019-03-14",
+"last": "2026-12-03"
+},
+{
+"adif": 378,
+"prefix": "HZ",
+"name": "SAUDI ARABIA",
+"contacted": true,
+"first": "2019-03-14",
+"last": "2026-12-02"
+},
+{
+"adif": 324,
+"prefix": "VU",
+"name": "INDIA",
+"contacted": true,
+"first": "2019-03-19",
+"last": "2026-12-02"
+},
+{
+"adif": 21,
+"prefix": "EA6",
+"name": "BALEARIC ISLANDS",
+"contacted": true,
+"first": "2019-03-20",
+"last": "2026-11-29"
+},
+{
+"adif": 15,
+"prefix": "UA0",
+"name": "ASIATIC RUSSIA",
+"contacted": true,
+"first": "2019-03-20",
+"last": "2026-12-02"
+},
+{
+"adif": 257,
+"prefix": "9H",
+"name": "MALTA",
+"contacted": true,
+"first": "2019-03-25",
+"last": "2026-11-28"
+},
+{
+"adif": 225,
+"prefix": "IS0",
+"name": "SARDINIA",
+"contacted": true,
+"first": "2019-03-31",
+"last": "2026-11-22"
+},
+{
+"adif": 145,
+"prefix": "YL",
+"name": "LATVIA",
+"contacted": true,
+"first": "2019-04-05",
+"last": "2026-12-02"
+},
+{
+"adif": 149,
+"prefix": "CU",
+"name": "AZORES",
+"contacted": true,
+"first": "2019-04-05",
+"last": "2026-09-10"
+},
+{
+"adif": 422,
+"prefix": "C5",
+"name": "THE GAMBIA",
+"contacted": true,
+"first": "2019-04-07",
+"last": "2026-10-29"
+},
+{
+"adif": 514,
+"prefix": "4O",
+"name": "MONTENEGRO",
+"contacted": true,
+"first": "2019-04-25",
+"last": "2026-05-14"
+},
+{
+"adif": 214,
+"prefix": "TK",
+"name": "CORSICA",
+"contacted": true,
+"first": "2019-04-26",
+"last": "2026-10-10"
+},
+{
+"adif": 29,
+"prefix": "EA8",
+"name": "CANARY ISLANDS",
+"contacted": true,
+"first": "2019-04-29",
+"last": "2026-11-26"
+},
+{
+"adif": 114,
+"prefix": "GD",
+"name": "ISLE OF MAN",
+"contacted": true,
+"first": "2019-05-03",
+"last": "2026-11-28"
+},
+{
+"adif": 299,
+"prefix": "9M2",
+"name": "WEST MALAYSIA",
+"contacted": true,
+"first": "2019-05-05",
+"last": "2025-08-13"
+},
+{
+"adif": 242,
+"prefix": "TF",
+"name": "ICELAND",
+"contacted": true,
+"first": "2019-05-09",
+"last": "2026-11-29"
+},
+{
+"adif": 304,
+"prefix": "A9",
+"name": "BAHRAIN",
+"contacted": true,
+"first": "2019-05-10",
+"last": "2026-11-27"
+},
+{
+"adif": 256,
+"prefix": "CT3",
+"name": "MADEIRA ISLANDS",
+"contacted": true,
+"first": "2019-05-14",
+"last": "2026-12-01"
+},
+{
+"adif": 501,
+"prefix": "E7",
+"name": "BOSNIA-HERZEGOVINA",
+"contacted": true,
+"first": "2019-05-18",
+"last": "2026-11-27"
+},
+{
+"adif": 333,
+"prefix": "YI",
+"name": "IRAQ",
+"contacted": true,
+"first": "2019-05-29",
+"last": "2026-11-24"
+},
+{
+"adif": 117,
+"prefix": "4U1ITU",
+"name": "ITU HQ",
+"contacted": true,
+"first": "2019-06-02",
+"last": "2026-06-05"
+},
+{
+"adif": 7,
+"prefix": "ZA",
+"name": "ALBANIA",
+"contacted": true,
+"first": "2019-06-05",
+"last": "2026-09-30"
+},
+{
+"adif": 382,
+"prefix": "J2",
+"name": "DJIBOUTI",
+"contacted": true,
+"first": "2019-06-07",
+"last": "2021-04-27"
+},
+{
+"adif": 296,
+"prefix": "YT",
+"name": "SERBIA",
+"contacted": true,
+"first": "2019-06-08",
+"last": "2026-11-30"
+},
+{
+"adif": 40,
+"prefix": "SV9",
+"name": "CRETE",
+"contacted": true,
+"first": "2019-06-11",
+"last": "2026-11-17"
+},
+{
+"adif": 370,
+"prefix": "A4",
+"name": "OMAN",
+"contacted": true,
+"first": "2019-06-27",
+"last": "2026-10-03"
+},
+{
+"adif": 453,
+"prefix": "FR",
+"name": "REUNION ISLAND",
+"contacted": true,
+"first": "2019-07-16",
+"last": "2026-11-29"
+},
+{
+"adif": 75,
+"prefix": "4L",
+"name": "GEORGIA",
+"contacted": true,
+"first": "2019-07-28",
+"last": "2026-10-27"
+},
+{
+"adif": 438,
+"prefix": "5R",
+"name": "MADAGASCAR",
+"contacted": true,
+"first": "2019-08-16",
+"last": "2026-01-06"
+},
+{
+"adif": 434,
+"prefix": "EL",
+"name": "LIBERIA",
+"contacted": true,
+"first": "2019-08-16",
+"last": "2024-04-16"
+},
+{
+"adif": 330,
+"prefix": "EP",
+"name": "IRAN",
+"contacted": true,
+"first": "2019-08-21",
+"last": "2024-12-29"
+},
+{
+"adif": 478,
+"prefix": "SU",
+"name": "EGYPT",
+"contacted": true,
+"first": "2019-09-07",
+"last": "2026-08-22"
+},
+{
+"adif": 260,
+"prefix": "3A",
+"name": "MONACO",
+"contacted": true,
+"first": "2019-09-14",
+"last": "2026-03-16"
+},
+{
+"adif": 409,
+"prefix": "D4",
+"name": "CAPE VERDE",
+"contacted": true,
+"first": "2019-10-01",
+"last": "2026-09-16"
+},
+{
+"adif": 420,
+"prefix": "TR",
+"name": "GABON",
+"contacted": true,
+"first": "2019-10-05",
+"last": "2026-11-30"
+},
+{
+"adif": 454,
+"prefix": "9X",
+"name": "RWANDA",
+"contacted": true,
+"first": "2019-10-07",
+"last": "2026-02-07"
+},
+{
+"adif": 402,
+"prefix": "A2",
+"name": "BOTSWANA",
+"contacted": true,
+"first": "2019-10-21",
+"last": "2025-04-26"
+},
+{
+"adif": 63,
+"prefix": "FY",
+"name": "FRENCH GUIANA",
+"contacted": true,
+"first": "2019-10-23",
+"last": "2025-06-08"
+},
+{
+"adif": 369,
+"prefix": "9N",
+"name": "NEPAL",
+"contacted": true,
+"first": "2019-10-24",
+"last": "2019-11-30"
+},
+{
+"adif": 446,
+"prefix": "CN",
+"name": "MOROCCO",
+"contacted": true,
+"first": "2019-11-24",
+"last": "2026-10-31"
+},
+{
+"adif": 348,
+"prefix": "9K",
+"name": "KUWAIT",
+"contacted": true,
+"first": "2019-11-24",
+"last": "2026-12-01"
+},
+{
+"adif": 424,
+"prefix": "9G",
+"name": "GHANA",
+"contacted": true,
+"first": "2019-11-27",
+"last": "2025-04-05"
+},
+{
+"adif": 480,
+"prefix": "XT",
+"name": "BURKINA FASO",
+"contacted": true,
+"first": "2019-12-03",
+"last": "2026-05-19"
+},
+{
+"adif": 179,
+"prefix": "ER",
+"name": "MOLDOVA",
+"contacted": true,
+"first": "2019-12-12",
+"last": "2026-07-21"
+},
+{
+"adif": 140,
+"prefix": "PZ",
+"name": "SURINAME",
+"contacted": true,
+"first": "2019-12-12",
+"last": "2026-10-02"
+},
+{
+"adif": 305,
+"prefix": "S2",
+"name": "BANGLADESH",
+"contacted": true,
+"first": "2019-12-13",
+"last": "2026-09-04"
+},
+{
+"adif": 251,
+"prefix": "HB0",
+"name": "LIECHTENSTEIN",
+"contacted": true,
+"first": "2019-12-17",
+"last": "2026-10-10"
+},
+{
+"adif": 464,
+"prefix": "V5",
+"name": "NAMIBIA",
+"contacted": true,
+"first": "2019-12-22",
+"last": "2026-11-14"
+},
+{
+"adif": 400,
+"prefix": "7X",
+"name": "ALGERIA",
+"contacted": true,
+"first": "2019-12-23",
+"last": "2026-05-30"
+},
+{
+"adif": 32,
+"prefix": "EA9",
+"name": "CEUTA & MELILLA",
+"contacted": true,
+"first": "2020-01-12",
+"last": "2026-04-06"
+},
+{
+"adif": 381,
+"prefix": "9V",
+"name": "SINGAPORE",
+"contacted": true,
+"first": "2020-01-20",
+"last": "2026-11-29"
+},
+{
+"adif": 13,
+"prefix": "CE9",
+"name": "ANTARCTICA",
+"contacted": true,
+"first": "2020-01-28",
+"last": "2026-11-28"
+},
+{
+"adif": 315,
+"prefix": "4S",
+"name": "SRI LANKA",
+"contacted": true,
+"first": "2020-02-05",
+"last": "2026-01-24"
+},
+{
+"adif": 283,
+"prefix": "ZC4",
+"name": "UK BASES ON CYPRUS",
+"contacted": true,
+"first": "2020-02-08",
+"last": "2022-06-15"
+},
+{
+"adif": 159,
+"prefix": "8Q",
+"name": "MALDIVES",
+"contacted": true,
+"first": "2020-02-14",
+"last": "2024-02-18"
+},
+{
+"adif": 483,
+"prefix": "5V7",
+"name": "TOGO",
+"contacted": true,
+"first": "2020-02-17",
+"last": "2025-11-19"
+},
+{
+"adif": 482,
+"prefix": "9J",
+"name": "ZAMBIA",
+"contacted": true,
+"first": "2020-03-08",
+"last": "2026-03-10"
+},
+{
+"adif": 122,
+"prefix": "GJ",
+"name": "JERSEY",
+"contacted": true,
+"first": "2020-03-09",
+"last": "2026-07-23"
+},
+{
+"adif": 444,
+"prefix": "5T",
+"name": "MAURITANIA",
+"contacted": true,
+"first": "2020-03-25",
+"last": "2021-10-16"
+},
+{
+"adif": 45,
+"prefix": "SV5",
+"name": "DODECANESE",
+"contacted": true,
+"first": "2020-04-15",
+"last": "2026-11-01"
+},
+{
+"adif": 502,
+"prefix": "Z3",
+"name": "NORTH MACEDONIA",
+"contacted": true,
+"first": "2020-04-28",
+"last": "2026-12-02"
+},
+{
+"adif": 379,
+"prefix": "S7",
+"name": "SEYCHELLES ISLANDS",
+"contacted": true,
+"first": "2020-06-17",
+"last": "2026-11-26"
+},
+{
+"adif": 522,
+"prefix": "Z6",
+"name": "REPUBLIC OF KOSOVO",
+"contacted": true,
+"first": "2020-08-10",
+"last": "2026-04-28"
+},
+{
+"adif": 222,
+"prefix": "OY",
+"name": "FAROE ISLANDS",
+"contacted": true,
+"first": "2020-08-19",
+"last": "2025-05-13"
+},
+{
+"adif": 278,
+"prefix": "T7",
+"name": "SAN MARINO",
+"contacted": true,
+"first": "2020-10-03",
+"last": "2026-10-09"
+},
+{
+"adif": 410,
+"prefix": "TT",
+"name": "CHAD",
+"contacted": true,
+"first": "2020-10-16",
+"last": "2026-09-13"
+},
+{
+"adif": 440,
+"prefix": "7Q",
+"name": "MALAWI",
+"contacted": true,
+"first": "2020-11-11",
+"last": "2023-12-28"
+},
+{
+"adif": 167,
+"prefix": "OJ0",
+"name": "MARKET REEF",
+"contacted": true,
+"first": "2021-01-09",
+"last": "2025-07-21"
+},
+{
+"adif": 372,
+"prefix": "AP",
+"name": "PAKISTAN",
+"contacted": true,
+"first": "2021-01-16",
+"last": "2026-11-09"
+},
+{
+"adif": 5,
+"prefix": "OH0",
+"name": "ALAND ISLANDS",
+"contacted": true,
+"first": "2021-02-05",
+"last": "2025-09-23"
+},
+{
+"adif": 132,
+"prefix": "ZP",
+"name": "PARAGUAY",
+"contacted": true,
+"first": "2021-02-21",
+"last": "2026-09-07"
+},
+{
+"adif": 126,
+"prefix": "UA2",
+"name": "KALININGRAD",
+"contacted": true,
+"first": "2021-02-27",
+"last": "2025-01-18"
+},
+{
+"adif": 107,
+"prefix": "3XA",
+"name": "GUINEA",
+"contacted": true,
+"first": "2021-03-21",
+"last": "2024-10-05"
+},
+{
+"adif": 181,
+"prefix": "C9",
+"name": "MOZAMBIQUE",
+"contacted": true,
+"first": "2021-04-03",
+"last": "2026-11-18"
+},
+{
+"adif": 450,
+"prefix": "5N",
+"name": "NIGERIA",
+"contacted": true,
+"first": "2021-05-30",
+"last": "2026-03-12"
+},
+{
+"adif": 250,
+"prefix": "ZD7",
+"name": "SAINT HELENA",
+"contacted": true,
+"first": "2021-07-19",
+"last": "2026-12-04"
+},
+{
+"adif": 237,
+"prefix": "OX",
+"name": "GREENLAND",
+"contacted": true,
+"first": "2021-07-29",
+"last": "2024-03-26"
+},
+{
+"adif": 468,
+"prefix": "3DA",
+"name": "KINGDOM OF ESWATINI",
+"contacted": true,
+"first": "2021-10-09",
+"last": "2024-11-07"
+},
+{
+"adif": 432,
+"prefix": "7P",
+"name": "LESOTHO",
+"contacted": true,
+"first": "2021-10-16",
+"last": "2026-10-28"
+},
+{
+"adif": 295,
+"prefix": "HV",
+"name": "VATICAN CITY",
+"contacted": true,
+"first": "2021-10-16",
+"last": "2024-04-27"
+},
+{
+"adif": 207,
+"prefix": "3B9",
+"name": "RODRIGUES ISLAND",
+"contacted": true,
+"first": "2021-12-05",
+"last": "2026-05-09"
+},
+{
+"adif": 416,
+"prefix": "TY",
+"name": "BENIN",
+"contacted": true,
+"first": "2022-01-19",
+"last": "2025-11-17"
+},
+{
+"adif": 144,
+"prefix": "CX",
+"name": "URUGUAY",
+"contacted": true,
+"first": "2022-02-03",
+"last": "2026-09-03"
+},
+{
+"adif": 456,
+"prefix": "6W",
+"name": "SENEGAL",
+"contacted": true,
+"first": "2022-02-10",
+"last": "2022-06-03"
+},
+{
+"adif": 452,
+"prefix": "Z2",
+"name": "ZIMBABWE",
+"contacted": true,
+"first": "2022-02-17",
+"last": "2023-08-19"
+},
+{
+"adif": 233,
+"prefix": "ZB2",
+"name": "GIBRALTAR",
+"contacted": true,
+"first": "2022-03-03",
+"last": "2025-11-21"
+},
+{
+"adif": 56,
+"prefix": "PY0F",
+"name": "FERNANDO DE NORONHA",
+"contacted": true,
+"first": "2022-03-07",
+"last": "2026-03-07"
+},
+{
+"adif": 430,
+"prefix": "5Z",
+"name": "KENYA",
+"contacted": true,
+"first": "2022-04-07",
+"last": "2026-12-04"
+},
+{
+"adif": 259,
+"prefix": "JW",
+"name": "SVALBARD",
+"contacted": true,
+"first": "2022-04-22",
+"last": "2022-04-24"
+},
+{
+"adif": 14,
+"prefix": "EK",
+"name": "ARMENIA",
+"contacted": true,
+"first": "2022-07-10",
+"last": "2025-06-11"
+},
+{
+"adif": 411,
+"prefix": "D6",
+"name": "COMOROS",
+"contacted": true,
+"first": "2022-08-10",
+"last": "2022-10-16"
+},
+{
+"adif": 354,
+"prefix": "OD",
+"name": "LEBANON",
+"contacted": true,
+"first": "2022-10-13",
+"last": "2025-12-25"
+},
+{
+"adif": 135,
+"prefix": "EX",
+"name": "KYRGYZSTAN",
+"contacted": true,
+"first": "2022-10-14",
+"last": "2026-10-27"
+},
+{
+"adif": 35,
+"prefix": "VK9X",
+"name": "CHRISTMAS ISLAND",
+"contacted": true,
+"first": "2022-10-29",
+"last": "2025-10-06"
+},
+{
+"adif": 143,
+"prefix": "XW",
+"name": "LAOS",
+"contacted": true,
+"first": "2022-11-02",
+"last": "2025-04-21"
+},
+{
+"adif": 470,
+"prefix": "5H",
+"name": "TANZANIA",
+"contacted": true,
+"first": "2022-11-11",
+"last": "2026-10-31"
+},
+{
+"adif": 41,
+"prefix": "FT5/W",
+"name": "CROZET ISLAND",
+"contacted": true,
+"first": "2022-12-31",
+"last": "2023-02-24"
+},
+{
+"adif": 412,
+"prefix": "TN",
+"name": "REPUBLIC OF THE CONGO",
+"contacted": true,
+"first": "2023-01-09",
+"last": "2026-09-20"
+},
+{
+"adif": 100,
+"prefix": "LU",
+"name": "ARGENTINA",
+"contacted": true,
+"first": "2023-01-14",
+"last": "2026-09-05"
+},
+{
+"adif": 4,
+"prefix": "3B7",
+"name": "AGALEGA & ST BRANDON ISLANDS",
+"contacted": true,
+"first": "2023-02-10",
+"last": "2023-05-29"
+},
+{
+"adif": 11,
+"prefix": "VU4",
+"name": "ANDAMAN & NICOBAR ISLANDS",
+"contacted": true,
+"first": "2023-03-03",
+"last": "2023-03-14"
+},
+{
+"adif": 235,
+"prefix": "VP8G",
+"name": "SOUTH GEORGIA ISLAND",
+"contacted": true,
+"first": "2023-03-14",
+"last": "2023-03-14"
+},
+{
+"adif": 274,
+"prefix": "ZD9",
+"name": "TRISTAN DA CUNHA & GOUGH ISLANDS",
+"contacted": true,
+"first": "2023-03-21",
+"last": "2023-03-21"
+},
+{
+"adif": 286,
+"prefix": "5X",
+"name": "UGANDA",
+"contacted": true,
+"first": "2023-04-06",
+"last": "2026-11-22"
+},
+{
+"adif": 428,
+"prefix": "TU",
+"name": "COTE D'IVOIRE",
+"contacted": true,
+"first": "2023-07-04",
+"last": "2024-09-12"
+},
+{
+"adif": 246,
+"prefix": "1A0",
+"name": "SOV MILITARY ORDER OF MALTA",
+"contacted": true,
+"first": "2023-07-26",
+"last": "2026-04-06"
+},
+{
+"adif": 169,
+"prefix": "FH",
+"name": "MAYOTTE",
+"contacted": true,
+"first": "2023-10-14",
+"last": "2025-01-06"
+},
+{
+"adif": 38,
+"prefix": "VK9C",
+"name": "COCOS (KEELING) ISLAND",
+"contacted": true,
+"first": "2023-11-03",
+"last": "2024-11-12"
+},
+{
+"adif": 458,
+"prefix": "9L",
+"name": "SIERRA LEONE",
+"contacted": true,
+"first": "2023-12-01",
+"last": "2025-11-10"
+},
+{
+"adif": 1,
+"prefix": "VE",
+"name": "CANADA",
+"contacted": true,
+"first": "2024-05-11",
+"last": "2025-09-25"
+},
+{
+"adif": 205,
+"prefix": "ZD8",
+"name": "ASCENSION ISLAND",
+"contacted": true,
+"first": "2024-05-16",
+"last": "2025-05-07"
+},
+{
+"adif": 219,
+"prefix": "S9",
+"name": "SAO TOME & PRINCIPE",
+"contacted": true,
+"first": "2024-09-08",
+"last": "2026-10-28"
+},
+{
+"adif": 180,
+"prefix": "SV/A",
+"name": "MOUNT ATHOS",
+"contacted": true,
+"first": "2025-01-26",
+"last": "2025-01-27"
+},
+{
+"adif": 408,
+"prefix": "TL",
+"name": "CENTRAL AFRICAN REPUBLIC",
+"contacted": true,
+"first": "2025-01-27",
+"last": "2026-09-27"
+},
+{
+"adif": 312,
+"prefix": "XU",
+"name": "CAMBODIA",
+"contacted": true,
+"first": "2025-03-13",
+"last": "2026-10-02"
+},
+{
+"adif": 142,
+"prefix": "VU7",
+"name": "LAKSHADWEEP ISLANDS",
+"contacted": true,
+"first": "2025-05-20",
+"last": "2026-02-18"
+},
+{
+"adif": 292,
+"prefix": "UJ",
+"name": "UZBEKISTAN",
+"contacted": true,
+"first": "2025-05-25",
+"last": "2025-05-29"
+},
+{
+"adif": 401,
+"prefix": "D2",
+"name": "ANGOLA",
+"contacted": true,
+"first": "2025-08-05",
+"last": "2026-11-24"
+},
+{
+"adif": 406,
+"prefix": "TJ",
+"name": "CAMEROON",
+"contacted": true,
+"first": "2025-08-15",
+"last": "2026-09-27"
+},
+{
+"adif": 109,
+"prefix": "J5",
+"name": "GUINEA-BISSAU",
+"contacted": true,
+"first": "2026-02-26",
+"last": "2026-03-15"
+},
+{
+"adif": 342,
+"prefix": "JY",
+"name": "JORDAN",
+"contacted": true,
+"first": "2026-03-07",
+"last": "2026-05-24"
+},
+{
+"adif": 24,
+"prefix": "3Y/B",
+"name": "BOUVET ISLAND",
+"contacted": true,
+"first": "2026-03-07",
+"last": "2026-03-12"
+},
+{
+"adif": 262,
+"prefix": "EY",
+"name": "TAJIKISTAN",
+"contacted": true,
+"first": "2026-04-12",
+"last": "2026-12-02"
+},
+{
+"adif": 363,
+"prefix": "JT",
+"name": "MONGOLIA",
+"contacted": true,
+"first": "2026-04-24",
+"last": "2026-06-28"
+},
+{
+"adif": 306,
+"prefix": "A5",
+"name": "BHUTAN",
+"contacted": true,
+"first": "2026-05-25",
+"last": "2026-08-20"
+},
+{
+"adif": 61,
+"prefix": "R1F",
+"name": "FRANZ JOSEF LAND",
+"contacted": true,
+"first": "2026-09-20",
+"last": "2026-09-25"
+},
+{
+"adif": 414,
+"prefix": "9Q",
+"name": "DEM. REP. OF THE CONGO",
+"contacted": true,
+"first": "2026-10-01",
+"last": "2026-10-11"
+},
+{
+"adif": 521,
+"prefix": "Z8",
+"name": "REPUBLIC OF SOUTH SUDAN",
+"contacted": true,
+"first": "2026-10-04",
+"last": "2026-11-25"
+},
+{
+"adif": 3,
+"prefix": "YA",
+"name": "AFGHANISTAN",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 10,
+"prefix": "FT5Z",
+"name": "AMSTERDAM & ST PAUL ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 18,
+"prefix": "4J",
+"name": "AZERBAIJAN",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 33,
+"prefix": "VQ9",
+"name": "CHAGOS ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 49,
+"prefix": "3C",
+"name": "EQUATORIAL GUINEA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 51,
+"prefix": "E3",
+"name": "ERITREA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 53,
+"prefix": "ET",
+"name": "ETHIOPIA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 99,
+"prefix": "FT/G",
+"name": "GLORIOSO ISLAND",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 111,
+"prefix": "VK0H",
+"name": "HEARD ISLAND",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 118,
+"prefix": "JX",
+"name": "JAN MAYEN",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 124,
+"prefix": "FT/J",
+"name": "JUAN DE NOVA, EUROPA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 131,
+"prefix": "FT5/X",
+"name": "KERGUELEN ISLAND",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 187,
+"prefix": "5U",
+"name": "NIGER",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 195,
+"prefix": "3C0",
+"name": "ANNOBON",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 201,
+"prefix": "ZS8",
+"name": "PRINCE EDWARD & MARION ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 232,
+"prefix": "T5",
+"name": "SOMALIA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 238,
+"prefix": "VP8O",
+"name": "SOUTH ORKNEY ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 240,
+"prefix": "VP8S",
+"name": "SOUTH SANDWICH ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 253,
+"prefix": "PY0S",
+"name": "SAINT PETER AND PAUL ROCKS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 273,
+"prefix": "PY0T",
+"name": "TRINDADE & MARTIM VAZ ISLANDS",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 276,
+"prefix": "FT/T",
+"name": "TROMELIN ISLAND",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 277,
+"prefix": "FP",
+"name": "SAINT PIERRE & MIQUELON",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 280,
+"prefix": "EZ",
+"name": "TURKMENISTAN",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 293,
+"prefix": "3W",
+"name": "VIET NAM",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 309,
+"prefix": "XZ",
+"name": "MYANMAR",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 384,
+"prefix": "YK",
+"name": "SYRIA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 404,
+"prefix": "9U",
+"name": "BURUNDI",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 436,
+"prefix": "5A",
+"name": "LIBYA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 442,
+"prefix": "TZ",
+"name": "MALI",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 474,
+"prefix": "3V",
+"name": "TUNISIA",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 492,
+"prefix": "7O",
+"name": "YEMEN",
+"contacted": false,
+"first": "",
+"last": ""
+},
+{
+"adif": 510,
+"prefix": "E4",
+"name": "PALESTINE",
+"contacted": false,
+"first": "",
+"last": ""
+}
+]
+}

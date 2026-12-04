@@ -1,0 +1,126 @@
+# DXCC Explorer — English (original). Copy this file to add a language:
+# name it after the language code (e.g. de.toml), translate the values and
+# put it in a "locales" folder next to the program.
+
+[language]
+name = "English"
+
+[toolbar]
+search = "Search prefix or entity (e.g. 3Y/B, Bouvet)"
+load_adif = "Load ADIF…"
+theme = "Theme"
+language = "Language"
+settings = "Settings"
+locator = "My locator"
+locator_hint = "e.g. KM47"
+reset_view = "Whole world"
+about = "About"
+
+[layer]
+mw = "Most Wanted"
+status = "My status"
+continent = "Continents"
+cq = "CQ zones"
+qo100 = "QO-100 DXCC"
+
+[theme]
+night = "Night map"
+atlas = "Atlas"
+dashboard = "Dashboard"
+amber = "Most Wanted (amber)"
+
+[list]
+sort_az = "A–Z"
+sort_mw = "By rank"
+all = "All"
+needed = "Needed"
+worked = "Worked"
+confirmed = "Confirmed"
+count = "{n} entities"
+
+[status]
+confirmed = "Confirmed"
+worked = "Worked"
+needed = "Needed"
+no_log = "No log loaded"
+
+[card]
+translated = "Translated from the English Wikipedia article."
+flag = "Flag"
+loading = "downloading…"
+need_token = "needs your callsign and Club Log API token (Settings)"
+years_ago = "{n} years ago"
+this_year = "this year"
+last_activity_hint = "latest year with at least {n} QSOs in Club Log"
+mw_source = "Source: Club Log"
+none = "Click an entity on the map or in the list."
+adif = "DXCC #"
+continent = "Continent"
+cq_itu = "CQ / ITU zone"
+position = "Position"
+utc = "UTC offset"
+distance = "Distance from {loc}"
+prefixes = "Prefixes"
+my_log = "My log"
+qsos = "QSOs"
+bands = "Bands"
+modes = "Modes"
+first_last = "First / last QSO"
+most_wanted = "Most Wanted rank"
+last_activity = "Last activation"
+not_loaded = "not loaded yet"
+summary = "About this entity"
+no_summary = "No Wikipedia summary for this entity."
+in_english = "Not available in this language — showing the English article."
+source = "Source:"
+
+[bar]
+dxcc = "DXCC: {worked} worked / {confirmed} confirmed / 340"
+qo100 = "QO-100 DXCC: {worked} worked / {confirmed} confirmed / {total}"
+qsos = "{n} QSOs"
+unknown = "{n} QSOs without an entity"
+zoom = "Zoom {z}×"
+loaded = "Loaded {file}"
+load_error = "Could not read {file}: {err}"
+
+[clublog]
+callsign = "Your callsign"
+callsign_hint = "e.g. TA4SO"
+callsign_help = "Club Log requires the callsign of the token owner in every request."
+need_setup = "Enter your callsign and your Club Log API token to download Club Log data."
+refused = "Club Log refused the request (HTTP {code})."
+refused_wait = "Club Log refused the last request; change the callsign or token to try again."
+rate_limited = "Club Log asked us to wait; try again in {min} min."
+token_store_error = "Could not save the token in the credential store: {err}"
+token = "Club Log API token"
+token_help = "Create one under Club Log › Settings › API. It is kept in the system credential store (Windows Credential Manager), not in the settings file."
+get_token = "Open the Club Log token page"
+update = "Update Club Log data"
+updated = "Club Log data from {date}"
+updating = "Downloading Club Log data…"
+bad_token = "Club Log did not accept the token."
+error = "Club Log download failed: {err}"
+activity_error = "activity data could not be read: {err}"
+[qo100]
+not_listed = "Not on the QO-100 DXCC list (outside the satellite's footprint)."
+contacted = "Contacted through QO-100"
+not_contacted = "No QSO through QO-100 yet"
+first_last = "First QSO {first} · last QSO {last}"
+mine = "My QO-100 QSOs: {n} · {status} · last {last}"
+mine_none = "Not in my log through QO-100 yet."
+legend_contacted = "Contacted via QO-100"
+legend_not_contacted = "No QO-100 QSO yet"
+legend_outside = "Not on the list"
+
+[mode]
+all = "All modes"
+cw = "CW"
+phone = "SSB"
+data = "Digital"
+help = "Counts only QSOs of this mode group from your log. SSB includes AM, FM and digital voice; Digital is FT8, FT4, RTTY, PSK, JT65 and other data modes."
+
+[about]
+title = "About DXCC Explorer"
+text = "Open-source DXCC atlas for radio amateurs. Licensed under GPL-3.0-or-later."
+data = "Map: Natural Earth (public domain). Entities and prefixes: AD1C country files (country-files.com). Summaries: Wikipedia (CC BY-SA 4.0); names: Wikidata (CC0). Most Wanted: Club Log (clublog.org). Flags: Wikimedia Commons (mostly public domain; licence shown on each card). QO-100 DXCC list: QO-100 Dx Club (qo100dx.club)."
+close = "Close"

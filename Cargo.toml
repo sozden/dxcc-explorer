@@ -1,0 +1,39 @@
+[package]
+name = "dxcc-explorer"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+authors = ["şadan özden"]
+description = "Open-source DXCC atlas for radio amateurs: world map, entity facts, Most Wanted ranks and your own ADIF log"
+rust-version = "1.85"
+
+[dependencies]
+eframe = { version = "0.35.0", features = ["persistence"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+rfd = "0.17"
+earcutr = "0.4"
+ureq = "3.3"
+png = "0.18"
+
+# the user's Club Log token lives in the system credential store
+[target.'cfg(windows)'.dependencies]
+keyring = { version = "3", features = ["windows-native"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+keyring = { version = "3", features = ["apple-native"] }
+
+# Secret Service (GNOME Keyring, KWallet) over D-Bus, pure Rust: no C libraries to link
+[target.'cfg(target_os = "linux")'.dependencies]
+keyring = { version = "3", features = ["async-secret-service", "tokio", "crypto-rust"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

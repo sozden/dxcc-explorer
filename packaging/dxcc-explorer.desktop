@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=DXCC Explorer
+Comment=DXCC atlas for radio amateurs
+Exec=dxcc-explorer %f
+Icon=dxcc-explorer
+Terminal=false
+Categories=HamRadio;Education;Geography;
+MimeType=text/x-adif;

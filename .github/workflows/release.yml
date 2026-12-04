@@ -1,0 +1,84 @@
+# Builds DXCC Explorer for Windows and Linux (64 and 32 bit) and attaches the
+# packages to a GitHub release. Runs when a release is published, or by hand
+# for an existing tag (Actions > release > Run workflow).
+name: release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag, e.g. v0.1.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, target: x86_64-pc-windows-msvc, name: windows-x64 }
+          - { os: windows-latest, target: i686-pc-windows-msvc, name: windows-x86 }
+          - { os: ubuntu-22.04, target: x86_64-unknown-linux-gnu, name: linux-x64 }
+          - { os: ubuntu-22.04, target: i686-unknown-linux-gnu, name: linux-x86 }
+    runs-on: ${{ matrix.os }}
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Rust toolchain
+        shell: bash
+        run: |
+          rustup update stable --no-self-update
+          rustup default stable
+          rustup target add ${{ matrix.target }}
+
+      - name: 32-bit C toolchain (Linux)
+        if: matrix.target == 'i686-unknown-linux-gnu'
+        run: sudo apt-get update && sudo apt-get install -y gcc-multilib
+
+      - name: Build
+        shell: bash
+        run: cargo build --release --locked --target ${{ matrix.target }}
+
+      - name: Test
+        if: matrix.target == 'x86_64-unknown-linux-gnu' || matrix.target == 'x86_64-pc-windows-msvc'
+        shell: bash
+        run: cargo test --release --locked --target ${{ matrix.target }}
+
+      - name: Package (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $dir = "DXCC-Explorer-$($env:TAG.TrimStart('v'))-${{ matrix.name }}"
+          New-Item -ItemType Directory $dir | Out-Null
+          Copy-Item target/${{ matrix.target }}/release/dxcc-explorer.exe $dir/
+          Copy-Item README.md, CHANGELOG.md $dir/
+          Copy-Item LICENSE $dir/LICENSE.txt
+          Compress-Archive -Path $dir -DestinationPath "$dir.zip"
+          (Get-FileHash "$dir.zip" -Algorithm SHA256).Hash.ToLower() + "  $dir.zip" | Out-File -Encoding ascii "$dir.zip.sha256"
+          gh release upload $env:TAG "$dir.zip" "$dir.zip.sha256" --clobber
+
+      - name: Package (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          dir="DXCC-Explorer-${TAG#v}-${{ matrix.name }}"
+          mkdir "$dir"
+          cp target/${{ matrix.target }}/release/dxcc-explorer "$dir/"
+          strip "$dir/dxcc-explorer" || true
+          cp README.md CHANGELOG.md "$dir/"
+          cp LICENSE "$dir/LICENSE.txt"
+          cp assets/icon.png "$dir/dxcc-explorer.png"
+          cp packaging/dxcc-explorer.desktop packaging/INSTALL-linux.txt "$dir/"
+          tar czf "$dir.tar.gz" "$dir"
+          sha256sum "$dir.tar.gz" > "$dir.tar.gz.sha256"
+          gh release upload "$TAG" "$dir.tar.gz" "$dir.tar.gz.sha256" --clobber

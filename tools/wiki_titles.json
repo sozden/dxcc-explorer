@@ -1,0 +1,2382 @@
+{
+ "246": {
+  "query": "Sovereign Military Order of Malta",
+  "title": "Sovereign Military Order of Malta",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q190353"
+ },
+ "247": {
+  "query": "Spratly Islands",
+  "title": "Spratly Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q215664"
+ },
+ "260": {
+  "query": "Monaco",
+  "title": "Monaco",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q235"
+ },
+ "4": {
+  "query": "Agaléga",
+  "title": "Agaléga",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q196042"
+ },
+ "165": {
+  "query": "Mauritius",
+  "title": "Mauritius",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1027"
+ },
+ "207": {
+  "query": "Rodriguez Island",
+  "title": "Rodrigues",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q208668"
+ },
+ "49": {
+  "query": "Equatorial Guinea",
+  "title": "Equatorial Guinea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q983"
+ },
+ "195": {
+  "query": "Annobon Island",
+  "title": "Annobón",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q3736616"
+ },
+ "176": {
+  "query": "Fiji",
+  "title": "Fiji",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q712"
+ },
+ "489": {
+  "query": "Conway Reef",
+  "title": "Conway Reef",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1057861"
+ },
+ "460": {
+  "query": "Rotuma Island",
+  "title": "Rotuma",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q459763"
+ },
+ "468": {
+  "query": "Kingdom of Eswatini",
+  "title": "Eswatini",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1050"
+ },
+ "474": {
+  "query": "Tunisia",
+  "title": "Tunisia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q948"
+ },
+ "293": {
+  "query": "Vietnam",
+  "title": "Vietnam",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q881"
+ },
+ "107": {
+  "query": "Guinea",
+  "title": "Guinea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1006"
+ },
+ "24": {
+  "query": "Bouvet Island",
+  "title": "Bouvet Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q23408"
+ },
+ "199": {
+  "query": "Peter I Island",
+  "title": "Peter I Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q202780"
+ },
+ "18": {
+  "query": "Azerbaijan",
+  "title": "Azerbaijan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q227"
+ },
+ "75": {
+  "query": "Georgia (country)",
+  "title": "Georgia (country)",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q230"
+ },
+ "514": {
+  "query": "Montenegro",
+  "title": "Montenegro",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q236"
+ },
+ "315": {
+  "query": "Sri Lanka",
+  "title": "Sri Lanka",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q854"
+ },
+ "117": {
+  "query": "International Telecommunication Union",
+  "title": "International Telecommunication Union",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q376150"
+ },
+ "289": {
+  "query": "United Nations HQ",
+  "title": "Headquarters of the United Nations",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q11297"
+ },
+ "511": {
+  "query": "Timor - Leste",
+  "title": "Timor-Leste",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q574"
+ },
+ "336": {
+  "query": "Israel",
+  "title": "Israel",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q801"
+ },
+ "436": {
+  "query": "Libya",
+  "title": "Libya",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1016"
+ },
+ "215": {
+  "query": "Cyprus",
+  "title": "Cyprus",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q229"
+ },
+ "470": {
+  "query": "Tanzania",
+  "title": "Tanzania",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q924"
+ },
+ "450": {
+  "query": "Nigeria",
+  "title": "Nigeria",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1033"
+ },
+ "438": {
+  "query": "Madagascar",
+  "title": "Madagascar",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1019"
+ },
+ "444": {
+  "query": "Mauritania",
+  "title": "Mauritania",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1025"
+ },
+ "187": {
+  "query": "Niger",
+  "title": "Niger",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1032"
+ },
+ "483": {
+  "query": "Togo",
+  "title": "Togo",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q945"
+ },
+ "190": {
+  "query": "Samoa",
+  "title": "Samoa",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q683"
+ },
+ "286": {
+  "query": "Uganda",
+  "title": "Uganda",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1036"
+ },
+ "430": {
+  "query": "Kenya",
+  "title": "Kenya",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q114"
+ },
+ "456": {
+  "query": "Senegal",
+  "title": "Senegal",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1041"
+ },
+ "82": {
+  "query": "Jamaica",
+  "title": "Jamaica",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q766"
+ },
+ "492": {
+  "query": "Yemen",
+  "title": "Yemen",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q805"
+ },
+ "432": {
+  "query": "Lesotho",
+  "title": "Lesotho",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1013"
+ },
+ "440": {
+  "query": "Malawi",
+  "title": "Malawi",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1020"
+ },
+ "400": {
+  "query": "Algeria",
+  "title": "Algeria",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q262"
+ },
+ "62": {
+  "query": "Barbados",
+  "title": "Barbados",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q244"
+ },
+ "159": {
+  "query": "Maldives",
+  "title": "Maldives",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q826"
+ },
+ "129": {
+  "query": "Guyana",
+  "title": "Guyana",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q734"
+ },
+ "497": {
+  "query": "Croatia",
+  "title": "Croatia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q224"
+ },
+ "424": {
+  "query": "Ghana",
+  "title": "Ghana",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q117"
+ },
+ "257": {
+  "query": "Malta",
+  "title": "Malta",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q233"
+ },
+ "482": {
+  "query": "Zambia",
+  "title": "Zambia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q953"
+ },
+ "348": {
+  "query": "Kuwait",
+  "title": "Kuwait",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q817"
+ },
+ "458": {
+  "query": "Sierra Leone",
+  "title": "Sierra Leone",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1044"
+ },
+ "299": {
+  "query": "West Malaysia",
+  "title": "Peninsular Malaysia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1973345"
+ },
+ "46": {
+  "query": "East Malaysia",
+  "title": "East Malaysia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1901211"
+ },
+ "369": {
+  "query": "Nepal",
+  "title": "Nepal",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q837"
+ },
+ "414": {
+  "query": "Dem. Rep. of the Congo",
+  "title": "Democratic Republic of the Congo",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q974"
+ },
+ "404": {
+  "query": "Burundi",
+  "title": "Burundi",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q967"
+ },
+ "381": {
+  "query": "Singapore",
+  "title": "Singapore",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q334"
+ },
+ "454": {
+  "query": "Rwanda",
+  "title": "Rwanda",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1037"
+ },
+ "90": {
+  "query": "Trinidad & Tobago",
+  "title": "Trinidad and Tobago",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q754"
+ },
+ "402": {
+  "query": "Botswana",
+  "title": "Botswana",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q963"
+ },
+ "160": {
+  "query": "Tonga",
+  "title": "Tonga",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q678"
+ },
+ "370": {
+  "query": "Oman",
+  "title": "Oman",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q842"
+ },
+ "306": {
+  "query": "Bhutan",
+  "title": "Bhutan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q917"
+ },
+ "391": {
+  "query": "United Arab Emirates",
+  "title": "United Arab Emirates",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q878"
+ },
+ "376": {
+  "query": "Qatar",
+  "title": "Qatar",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q846"
+ },
+ "304": {
+  "query": "Bahrain",
+  "title": "Bahrain",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q398"
+ },
+ "372": {
+  "query": "Pakistan",
+  "title": "Pakistan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q843"
+ },
+ "506": {
+  "query": "Scarborough Reef",
+  "title": "Scarborough Shoal",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q628716"
+ },
+ "386": {
+  "query": "Taiwan",
+  "title": "Taiwan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q865"
+ },
+ "505": {
+  "query": "Pratas Island",
+  "title": "Pratas Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q11103595"
+ },
+ "318": {
+  "query": "China",
+  "title": "China",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q148"
+ },
+ "157": {
+  "query": "Nauru",
+  "title": "Nauru",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q697"
+ },
+ "203": {
+  "query": "Andorra",
+  "title": "Andorra",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q228"
+ },
+ "422": {
+  "query": "The Gambia",
+  "title": "The Gambia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1005"
+ },
+ "60": {
+  "query": "Bahamas",
+  "title": "The Bahamas",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q778"
+ },
+ "181": {
+  "query": "Mozambique",
+  "title": "Mozambique",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1029"
+ },
+ "112": {
+  "query": "Chile",
+  "title": "Chile",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q298"
+ },
+ "217": {
+  "query": "Desventuradas Islands",
+  "title": "Desventuradas Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1160526"
+ },
+ "47": {
+  "query": "Easter Island",
+  "title": "Easter Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q14452"
+ },
+ "125": {
+  "query": "Juan Fernandez Islands",
+  "title": "Juan Fernández Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q156325"
+ },
+ "13": {
+  "query": "Antarctica",
+  "title": "Antarctica",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q51"
+ },
+ "70": {
+  "query": "Cuba",
+  "title": "Cuba",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q241"
+ },
+ "446": {
+  "query": "Morocco",
+  "title": "Morocco",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1028"
+ },
+ "104": {
+  "query": "Bolivia",
+  "title": "Bolivia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q750"
+ },
+ "272": {
+  "query": "Portugal",
+  "title": "Portugal",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q45"
+ },
+ "256": {
+  "query": "Madeira Islands",
+  "title": "Madeira",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26253"
+ },
+ "149": {
+  "query": "Azores",
+  "title": "Azores",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25263"
+ },
+ "144": {
+  "query": "Uruguay",
+  "title": "Uruguay",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q77"
+ },
+ "211": {
+  "query": "Sable Island",
+  "title": "Sable Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1336091"
+ },
+ "252": {
+  "query": "St. Paul Island (Nova Scotia)",
+  "title": "St. Paul Island (Nova Scotia)",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q623775"
+ },
+ "401": {
+  "query": "Angola",
+  "title": "Angola",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q916"
+ },
+ "409": {
+  "query": "Cabo Verde",
+  "title": "Cape Verde",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1011"
+ },
+ "411": {
+  "query": "Comoros",
+  "title": "Comoros",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q970"
+ },
+ "230": {
+  "query": "Germany",
+  "title": "Germany",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q183"
+ },
+ "375": {
+  "query": "Philippines",
+  "title": "Philippines",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q928"
+ },
+ "51": {
+  "query": "Eritrea",
+  "title": "Eritrea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q986"
+ },
+ "510": {
+  "query": "State of Palestine",
+  "title": "Palestine",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q219060"
+ },
+ "191": {
+  "query": "Northern Cook Islands",
+  "title": "Northern Cook Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q11832316"
+ },
+ "234": {
+  "query": "Southern Cook Islands",
+  "title": "Cook Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26988"
+ },
+ "188": {
+  "query": "Niue",
+  "title": "Niue",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q34020"
+ },
+ "501": {
+  "query": "Bosnia-Herzegovina",
+  "title": "Bosnia and Herzegovina",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q225"
+ },
+ "281": {
+  "query": "Spain",
+  "title": "Spain",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q29"
+ },
+ "21": {
+  "query": "Balearic Islands",
+  "title": "Balearic Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5765"
+ },
+ "29": {
+  "query": "Canary Islands",
+  "title": "Canary Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5813"
+ },
+ "32": {
+  "query": "Ceuta",
+  "title": "Ceuta",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5823"
+ },
+ "245": {
+  "query": "Ireland",
+  "title": "Ireland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q22890"
+ },
+ "14": {
+  "query": "Armenia",
+  "title": "Armenia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q399"
+ },
+ "434": {
+  "query": "Liberia",
+  "title": "Liberia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1014"
+ },
+ "330": {
+  "query": "Iran",
+  "title": "Iran",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q794"
+ },
+ "179": {
+  "query": "Moldova",
+  "title": "Moldova",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q217"
+ },
+ "52": {
+  "query": "Estonia",
+  "title": "Estonia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q191"
+ },
+ "53": {
+  "query": "Ethiopia",
+  "title": "Ethiopia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q115"
+ },
+ "27": {
+  "query": "Belarus",
+  "title": "Belarus",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q184"
+ },
+ "135": {
+  "query": "Kyrgyzstan",
+  "title": "Kyrgyzstan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q813"
+ },
+ "262": {
+  "query": "Tajikistan",
+  "title": "Tajikistan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q863"
+ },
+ "280": {
+  "query": "Turkmenistan",
+  "title": "Turkmenistan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q874"
+ },
+ "227": {
+  "query": "France",
+  "title": "France",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q142"
+ },
+ "79": {
+  "query": "Guadeloupe",
+  "title": "Guadeloupe",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q17012"
+ },
+ "169": {
+  "query": "Mayotte",
+  "title": "Mayotte",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q17063"
+ },
+ "516": {
+  "query": "St. Barthelemy",
+  "title": "Saint Barthélemy",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25362"
+ },
+ "162": {
+  "query": "New Caledonia",
+  "title": "New Caledonia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q33788"
+ },
+ "512": {
+  "query": "Chesterfield Islands",
+  "title": "Chesterfield Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1070802"
+ },
+ "84": {
+  "query": "Martinique",
+  "title": "Martinique",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q17054"
+ },
+ "175": {
+  "query": "French Polynesia",
+  "title": "French Polynesia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q30971"
+ },
+ "508": {
+  "query": "Austral Islands",
+  "title": "Austral Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q930426"
+ },
+ "36": {
+  "query": "Clipperton Island",
+  "title": "Clipperton Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q161258"
+ },
+ "509": {
+  "query": "Marquesas Islands",
+  "title": "Marquesas Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q172697"
+ },
+ "277": {
+  "query": "St. Pierre & Miquelon",
+  "title": "Saint Pierre and Miquelon",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q34617"
+ },
+ "453": {
+  "query": "Reunion Island",
+  "title": "Réunion",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q17070"
+ },
+ "213": {
+  "query": "Collectivity of Saint Martin",
+  "title": "Collectivity of Saint Martin",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q126125"
+ },
+ "99": {
+  "query": "Glorioso Islands",
+  "title": "Glorioso Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q236601"
+ },
+ "124": {
+  "query": "Juan de Nova Island",
+  "title": "Juan de Nova Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q237034"
+ },
+ "276": {
+  "query": "Tromelin Island",
+  "title": "Tromelin Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q234208"
+ },
+ "41": {
+  "query": "Crozet Island",
+  "title": "Crozet Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q201698"
+ },
+ "131": {
+  "query": "Kerguelen Islands",
+  "title": "Kerguelen Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46772"
+ },
+ "10": {
+  "query": "Île Amsterdam",
+  "title": "Île Amsterdam",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q194215"
+ },
+ "298": {
+  "query": "Wallis & Futuna Islands",
+  "title": "Wallis and Futuna",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q35555"
+ },
+ "63": {
+  "query": "French Guiana",
+  "title": "French Guiana",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q3769"
+ },
+ "223": {
+  "query": "England",
+  "title": "England",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q21"
+ },
+ "114": {
+  "query": "Isle of Man",
+  "title": "Isle of Man",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q9676"
+ },
+ "265": {
+  "query": "Northern Ireland",
+  "title": "Northern Ireland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26"
+ },
+ "122": {
+  "query": "Jersey",
+  "title": "Jersey",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q785"
+ },
+ "279": {
+  "query": "Scotland",
+  "title": "Scotland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q22"
+ },
+ "106": {
+  "query": "Guernsey",
+  "title": "Guernsey",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q3311985"
+ },
+ "294": {
+  "query": "Wales",
+  "title": "Wales",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25"
+ },
+ "185": {
+  "query": "Solomon Islands",
+  "title": "Solomon Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q685"
+ },
+ "507": {
+  "query": "Temotu Province",
+  "title": "Temotu Province",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q936088"
+ },
+ "239": {
+  "query": "Hungary",
+  "title": "Hungary",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q28"
+ },
+ "287": {
+  "query": "Switzerland",
+  "title": "Switzerland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q39"
+ },
+ "251": {
+  "query": "Liechtenstein",
+  "title": "Liechtenstein",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q347"
+ },
+ "120": {
+  "query": "Ecuador",
+  "title": "Ecuador",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q736"
+ },
+ "71": {
+  "query": "Galapagos Islands",
+  "title": "Galápagos Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q38095"
+ },
+ "78": {
+  "query": "Haiti",
+  "title": "Haiti",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q790"
+ },
+ "72": {
+  "query": "Dominican Republic",
+  "title": "Dominican Republic",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q786"
+ },
+ "116": {
+  "query": "Colombia",
+  "title": "Colombia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q739"
+ },
+ "216": {
+  "query": "San Andrés, Providencia and Santa Catalina",
+  "title": "San Andrés and Providencia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26855"
+ },
+ "161": {
+  "query": "Malpelo Island",
+  "title": "Malpelo Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q750683"
+ },
+ "137": {
+  "query": "Republic of Korea",
+  "title": "South Korea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q884"
+ },
+ "88": {
+  "query": "Panama",
+  "title": "Panama",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q804"
+ },
+ "80": {
+  "query": "Honduras",
+  "title": "Honduras",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q783"
+ },
+ "387": {
+  "query": "Thailand",
+  "title": "Thailand",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q869"
+ },
+ "295": {
+  "query": "Vatican City",
+  "title": "Vatican City",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q237"
+ },
+ "378": {
+  "query": "Saudi Arabia",
+  "title": "Saudi Arabia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q851"
+ },
+ "248": {
+  "query": "Italy",
+  "title": "Italy",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q38"
+ },
+ "225": {
+  "query": "Sardinia",
+  "title": "Sardinia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1462"
+ },
+ "382": {
+  "query": "Djibouti",
+  "title": "Djibouti",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q977"
+ },
+ "77": {
+  "query": "Grenada",
+  "title": "Grenada",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q769"
+ },
+ "109": {
+  "query": "Guinea-Bissau",
+  "title": "Guinea-Bissau",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1007"
+ },
+ "97": {
+  "query": "St. Lucia",
+  "title": "Saint Lucia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q760"
+ },
+ "95": {
+  "query": "Dominica",
+  "title": "Dominica",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q784"
+ },
+ "98": {
+  "query": "Saint Vincent and the Grenadines",
+  "title": "Saint Vincent and the Grenadines",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q757"
+ },
+ "339": {
+  "query": "Japan",
+  "title": "Japan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q17"
+ },
+ "177": {
+  "query": "Minami Torishima",
+  "title": "Minamitorishima",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1047492"
+ },
+ "192": {
+  "query": "Bonin Islands",
+  "title": "Bonin Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q243634"
+ },
+ "363": {
+  "query": "Mongolia",
+  "title": "Mongolia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q711"
+ },
+ "259": {
+  "query": "Svalbard",
+  "title": "Svalbard",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25231"
+ },
+ "118": {
+  "query": "Jan Mayen",
+  "title": "Jan Mayen",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q14056"
+ },
+ "342": {
+  "query": "Jordan",
+  "title": "Jordan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q810"
+ },
+ "291": {
+  "query": "United States",
+  "title": "United States",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q30"
+ },
+ "105": {
+  "query": "Guantanamo Bay",
+  "title": "Guantánamo Bay",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q208035"
+ },
+ "166": {
+  "query": "Northern Mariana Islands",
+  "title": "Northern Mariana Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q16644"
+ },
+ "20": {
+  "query": "Baker Island",
+  "title": "Baker Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46879"
+ },
+ "103": {
+  "query": "Guam",
+  "title": "Guam",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q16635"
+ },
+ "123": {
+  "query": "Johnston Island",
+  "title": "Johnston Atoll",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q131008"
+ },
+ "174": {
+  "query": "Midway Island",
+  "title": "Midway Atoll",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q47863"
+ },
+ "197": {
+  "query": "Palmyra Atoll",
+  "title": "Palmyra Atoll",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q123076"
+ },
+ "110": {
+  "query": "Hawaii",
+  "title": "Hawaii",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q782"
+ },
+ "138": {
+  "query": "Kure Island",
+  "title": "Kure Atoll",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q686179"
+ },
+ "9": {
+  "query": "American Samoa",
+  "title": "American Samoa",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q16641"
+ },
+ "515": {
+  "query": "Swains Island",
+  "title": "Swains Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1128488"
+ },
+ "297": {
+  "query": "Wake Island",
+  "title": "Wake Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q43296"
+ },
+ "6": {
+  "query": "Alaska",
+  "title": "Alaska",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q797"
+ },
+ "182": {
+  "query": "Navassa Island",
+  "title": "Navassa Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25359"
+ },
+ "285": {
+  "query": "US Virgin Islands",
+  "title": "United States Virgin Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q11703"
+ },
+ "202": {
+  "query": "Puerto Rico",
+  "title": "Puerto Rico",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1183"
+ },
+ "43": {
+  "query": "Desecheo Island",
+  "title": "Desecheo Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1200572"
+ },
+ "266": {
+  "query": "Norway",
+  "title": "Norway",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q20"
+ },
+ "100": {
+  "query": "Argentina",
+  "title": "Argentina",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q414"
+ },
+ "254": {
+  "query": "Luxembourg",
+  "title": "Luxembourg",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q32"
+ },
+ "146": {
+  "query": "Lithuania",
+  "title": "Lithuania",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q37"
+ },
+ "212": {
+  "query": "Bulgaria",
+  "title": "Bulgaria",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q219"
+ },
+ "136": {
+  "query": "Peru",
+  "title": "Peru",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q419"
+ },
+ "354": {
+  "query": "Lebanon",
+  "title": "Lebanon",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q822"
+ },
+ "206": {
+  "query": "Austria",
+  "title": "Austria",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q40"
+ },
+ "224": {
+  "query": "Finland",
+  "title": "Finland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q33"
+ },
+ "5": {
+  "query": "Aland Islands",
+  "title": "Åland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5689"
+ },
+ "167": {
+  "query": "Market Reef",
+  "title": "Märket",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q163395"
+ },
+ "503": {
+  "query": "Czech Republic",
+  "title": "Czech Republic",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q213"
+ },
+ "504": {
+  "query": "Slovak Republic",
+  "title": "Slovakia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q214"
+ },
+ "209": {
+  "query": "Belgium",
+  "title": "Belgium",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q31"
+ },
+ "237": {
+  "query": "Greenland",
+  "title": "Greenland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q223"
+ },
+ "222": {
+  "query": "Faroe Islands",
+  "title": "Faroe Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q4628"
+ },
+ "221": {
+  "query": "Denmark",
+  "title": "Denmark",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q35"
+ },
+ "163": {
+  "query": "Papua New Guinea",
+  "title": "Papua New Guinea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q691"
+ },
+ "91": {
+  "query": "Aruba",
+  "title": "Aruba",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q21203"
+ },
+ "344": {
+  "query": "DPR of Korea",
+  "title": "North Korea",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q423"
+ },
+ "263": {
+  "query": "Netherlands",
+  "title": "Netherlands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q55"
+ },
+ "517": {
+  "query": "Curacao",
+  "title": "Curaçao",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25279"
+ },
+ "520": {
+  "query": "Bonaire",
+  "title": "Bonaire",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25396"
+ },
+ "519": {
+  "query": "Sint Eustatius",
+  "title": "Sint Eustatius",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26180"
+ },
+ "518": {
+  "query": "Sint Maarten",
+  "title": "Sint Maarten",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26273"
+ },
+ "108": {
+  "query": "Brazil",
+  "title": "Brazil",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q155"
+ },
+ "56": {
+  "query": "Fernando de Noronha",
+  "title": "Fernando de Noronha",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q175057"
+ },
+ "253": {
+  "query": "Saint Peter and Saint Paul Archipelago",
+  "title": "Saint Peter and Saint Paul Archipelago",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q241357"
+ },
+ "273": {
+  "query": "Trindade and Martim Vaz",
+  "title": "Trindade and Martim Vaz",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q241478"
+ },
+ "140": {
+  "query": "Suriname",
+  "title": "Suriname",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q730"
+ },
+ "61": {
+  "query": "Franz Josef Land",
+  "title": "Franz Josef Land",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q185018"
+ },
+ "302": {
+  "query": "Western Sahara",
+  "title": "Western Sahara",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q6250"
+ },
+ "305": {
+  "query": "Bangladesh",
+  "title": "Bangladesh",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q902"
+ },
+ "499": {
+  "query": "Slovenia",
+  "title": "Slovenia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q215"
+ },
+ "379": {
+  "query": "Seychelles",
+  "title": "Seychelles",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1042"
+ },
+ "219": {
+  "query": "Sao Tome & Principe",
+  "title": "São Tomé and Príncipe",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1039"
+ },
+ "284": {
+  "query": "Sweden",
+  "title": "Sweden",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q34"
+ },
+ "269": {
+  "query": "Poland",
+  "title": "Poland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q36"
+ },
+ "466": {
+  "query": "Sudan",
+  "title": "Sudan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1049"
+ },
+ "478": {
+  "query": "Egypt",
+  "title": "Egypt",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q79"
+ },
+ "236": {
+  "query": "Greece",
+  "title": "Greece",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q41"
+ },
+ "180": {
+  "query": "Mount Athos",
+  "title": "Mount Athos",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q130321"
+ },
+ "45": {
+  "query": "Dodecanese",
+  "title": "Dodecanese",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q131555"
+ },
+ "40": {
+  "query": "Crete",
+  "title": "Crete",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q34374"
+ },
+ "282": {
+  "query": "Tuvalu",
+  "title": "Tuvalu",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q672"
+ },
+ "301": {
+  "query": "Gilbert Islands",
+  "title": "Gilbert Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q271876"
+ },
+ "31": {
+  "query": "Phoenix Islands",
+  "title": "Phoenix Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q271674"
+ },
+ "48": {
+  "query": "Line Islands",
+  "title": "Line Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q234796"
+ },
+ "490": {
+  "query": "Banaba Island",
+  "title": "Banaba",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q271901"
+ },
+ "232": {
+  "query": "Somalia",
+  "title": "Somalia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1045"
+ },
+ "278": {
+  "query": "San Marino",
+  "title": "San Marino",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q238"
+ },
+ "22": {
+  "query": "Palau",
+  "title": "Palau",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q695"
+ },
+ "390": {
+  "query": "Turkey",
+  "title": "Turkey",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q43"
+ },
+ "242": {
+  "query": "Iceland",
+  "title": "Iceland",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q189"
+ },
+ "76": {
+  "query": "Guatemala",
+  "title": "Guatemala",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q774"
+ },
+ "308": {
+  "query": "Costa Rica",
+  "title": "Costa Rica",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q800"
+ },
+ "37": {
+  "query": "Cocos Island",
+  "title": "Cocos Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q215081"
+ },
+ "406": {
+  "query": "Cameroon",
+  "title": "Cameroon",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1009"
+ },
+ "214": {
+  "query": "Corsica",
+  "title": "Corsica",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q14112"
+ },
+ "408": {
+  "query": "Central African Republic",
+  "title": "Central African Republic",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q929"
+ },
+ "412": {
+  "query": "Republic of the Congo",
+  "title": "Republic of the Congo",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q971"
+ },
+ "420": {
+  "query": "Gabon",
+  "title": "Gabon",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1000"
+ },
+ "410": {
+  "query": "Chad",
+  "title": "Chad",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q657"
+ },
+ "428": {
+  "query": "Cote d'Ivoire",
+  "title": "Ivory Coast",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1008"
+ },
+ "416": {
+  "query": "Benin",
+  "title": "Benin",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q962"
+ },
+ "442": {
+  "query": "Mali",
+  "title": "Mali",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q912"
+ },
+ "54": {
+  "query": "European Russia",
+  "title": "European Russia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q875134"
+ },
+ "126": {
+  "query": "Kaliningrad Oblast",
+  "title": "Kaliningrad Oblast",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1749"
+ },
+ "15": {
+  "query": "Asian Russia",
+  "title": "Siberia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5428"
+ },
+ "292": {
+  "query": "Uzbekistan",
+  "title": "Uzbekistan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q265"
+ },
+ "130": {
+  "query": "Kazakhstan",
+  "title": "Kazakhstan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q232"
+ },
+ "288": {
+  "query": "Ukraine",
+  "title": "Ukraine",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q212"
+ },
+ "94": {
+  "query": "Antigua & Barbuda",
+  "title": "Antigua and Barbuda",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q781"
+ },
+ "66": {
+  "query": "Belize",
+  "title": "Belize",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q242"
+ },
+ "249": {
+  "query": "St. Kitts & Nevis",
+  "title": "Saint Kitts and Nevis",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q763"
+ },
+ "464": {
+  "query": "Namibia",
+  "title": "Namibia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1030"
+ },
+ "173": {
+  "query": "Federated States of Micronesia",
+  "title": "Federated States of Micronesia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q702"
+ },
+ "168": {
+  "query": "Marshall Islands",
+  "title": "Marshall Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q709"
+ },
+ "345": {
+  "query": "Brunei Darussalam",
+  "title": "Brunei",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q921"
+ },
+ "1": {
+  "query": "Canada",
+  "title": "Canada",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q16"
+ },
+ "150": {
+  "query": "Australia",
+  "title": "Australia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q408"
+ },
+ "111": {
+  "query": "Heard Island",
+  "title": "Heard Island and McDonald Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q131198"
+ },
+ "153": {
+  "query": "Macquarie Island",
+  "title": "Macquarie Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46650"
+ },
+ "38": {
+  "query": "Cocos (Keeling) Islands",
+  "title": "Cocos (Keeling) Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q36004"
+ },
+ "147": {
+  "query": "Lord Howe Island",
+  "title": "Lord Howe Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q104784"
+ },
+ "171": {
+  "query": "Mellish Reef",
+  "title": "Coral Sea Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q172216"
+ },
+ "189": {
+  "query": "Norfolk Island",
+  "title": "Norfolk Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q31057"
+ },
+ "303": {
+  "query": "Willis Island",
+  "title": "Willis Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q3179368"
+ },
+ "35": {
+  "query": "Christmas Island",
+  "title": "Christmas Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q31063"
+ },
+ "12": {
+  "query": "Anguilla",
+  "title": "Anguilla",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25228"
+ },
+ "96": {
+  "query": "Montserrat",
+  "title": "Montserrat",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q13353"
+ },
+ "65": {
+  "query": "British Virgin Islands",
+  "title": "British Virgin Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q25305"
+ },
+ "89": {
+  "query": "Turks & Caicos Islands",
+  "title": "Turks and Caicos Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q18221"
+ },
+ "172": {
+  "query": "Pitcairn Island",
+  "title": "Pitcairn Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1779748"
+ },
+ "513": {
+  "query": "Ducie Island",
+  "title": "Ducie Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1122663"
+ },
+ "141": {
+  "query": "Falkland Islands",
+  "title": "Falkland Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q9648"
+ },
+ "235": {
+  "query": "South Georgia Island",
+  "title": "South Georgia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1137202"
+ },
+ "241": {
+  "query": "South Shetland Islands",
+  "title": "South Shetland Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q140948"
+ },
+ "238": {
+  "query": "South Orkney Islands",
+  "title": "South Orkney Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q207383"
+ },
+ "240": {
+  "query": "South Sandwich Islands",
+  "title": "South Sandwich Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q118223"
+ },
+ "64": {
+  "query": "Bermuda",
+  "title": "Bermuda",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q23635"
+ },
+ "33": {
+  "query": "Chagos Islands",
+  "title": "Chagos Archipelago",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q192188"
+ },
+ "321": {
+  "query": "Hong Kong",
+  "title": "Hong Kong",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q8646"
+ },
+ "324": {
+  "query": "India",
+  "title": "India",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q668"
+ },
+ "11": {
+  "query": "Andaman and Nicobar Islands",
+  "title": "Andaman and Nicobar Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q40888"
+ },
+ "142": {
+  "query": "Lakshadweep Islands",
+  "title": "Lakshadweep",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q26927"
+ },
+ "50": {
+  "query": "Mexico",
+  "title": "Mexico",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q96"
+ },
+ "204": {
+  "query": "Revillagigedo Islands",
+  "title": "Revillagigedo Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q849318"
+ },
+ "480": {
+  "query": "Burkina Faso",
+  "title": "Burkina Faso",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q965"
+ },
+ "312": {
+  "query": "Cambodia",
+  "title": "Cambodia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q424"
+ },
+ "143": {
+  "query": "Laos",
+  "title": "Laos",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q819"
+ },
+ "152": {
+  "query": "Macao",
+  "title": "Macau",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q14773"
+ },
+ "309": {
+  "query": "Myanmar",
+  "title": "Myanmar",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q836"
+ },
+ "3": {
+  "query": "Afghanistan",
+  "title": "Afghanistan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q889"
+ },
+ "327": {
+  "query": "Indonesia",
+  "title": "Indonesia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q252"
+ },
+ "333": {
+  "query": "Iraq",
+  "title": "Iraq",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q796"
+ },
+ "158": {
+  "query": "Vanuatu",
+  "title": "Vanuatu",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q686"
+ },
+ "384": {
+  "query": "Syria",
+  "title": "Syria",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q858"
+ },
+ "145": {
+  "query": "Latvia",
+  "title": "Latvia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q211"
+ },
+ "86": {
+  "query": "Nicaragua",
+  "title": "Nicaragua",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q811"
+ },
+ "275": {
+  "query": "Romania",
+  "title": "Romania",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q218"
+ },
+ "74": {
+  "query": "El Salvador",
+  "title": "El Salvador",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q792"
+ },
+ "296": {
+  "query": "Serbia",
+  "title": "Serbia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q403"
+ },
+ "148": {
+  "query": "Venezuela",
+  "title": "Venezuela",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q717"
+ },
+ "17": {
+  "query": "Aves Island",
+  "title": "Isla de Aves",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q790669"
+ },
+ "452": {
+  "query": "Zimbabwe",
+  "title": "Zimbabwe",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q954"
+ },
+ "502": {
+  "query": "North Macedonia",
+  "title": "North Macedonia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q221"
+ },
+ "522": {
+  "query": "Republic of Kosovo",
+  "title": "Kosovo",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1246"
+ },
+ "521": {
+  "query": "Republic of South Sudan",
+  "title": "South Sudan",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q958"
+ },
+ "7": {
+  "query": "Albania",
+  "title": "Albania",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q222"
+ },
+ "233": {
+  "query": "Gibraltar",
+  "title": "Gibraltar",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q1410"
+ },
+ "283": {
+  "query": "Akrotiri and Dhekelia",
+  "title": "Akrotiri and Dhekelia",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q37362"
+ },
+ "250": {
+  "query": "St. Helena",
+  "title": "Saint Helena",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q34497"
+ },
+ "205": {
+  "query": "Ascension Island",
+  "title": "Ascension Island",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46197"
+ },
+ "274": {
+  "query": "Tristan da Cunha",
+  "title": "Tristan da Cunha",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q220982"
+ },
+ "69": {
+  "query": "Cayman Islands",
+  "title": "Cayman Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q5785"
+ },
+ "270": {
+  "query": "Tokelau Islands",
+  "title": "Tokelau",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q36823"
+ },
+ "170": {
+  "query": "New Zealand",
+  "title": "New Zealand",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q664"
+ },
+ "34": {
+  "query": "Chatham Islands",
+  "title": "Chatham Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q115459"
+ },
+ "133": {
+  "query": "Kermadec Islands",
+  "title": "Kermadec Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q114935"
+ },
+ "16": {
+  "query": "New Zealand Subantarctic Islands",
+  "title": "New Zealand Subantarctic Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46275"
+ },
+ "132": {
+  "query": "Paraguay",
+  "title": "Paraguay",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q733"
+ },
+ "462": {
+  "query": "South Africa",
+  "title": "South Africa",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q258"
+ },
+ "201": {
+  "query": "Prince Edward Islands",
+  "title": "Prince Edward Islands",
+  "missing": false,
+  "disambiguation": false,
+  "qid": "Q46623"
+ }
+}

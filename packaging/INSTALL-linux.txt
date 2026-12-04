@@ -1,0 +1,18 @@
+DXCC Explorer for Linux
+
+Built on Ubuntu 22.04: runs on glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+,
+Mint 21+, Fedora 36+). Needs a desktop with X11 or Wayland and OpenGL, which every
+normal desktop has.
+
+Run ./dxcc-explorer from this folder, or ./dxcc-explorer my-log.adi to open a log.
+
+To have it in the menu:
+
+  mkdir -p ~/.local/bin ~/.local/share/applications ~/.local/share/icons/hicolor/256x256/apps
+  cp dxcc-explorer ~/.local/bin/
+  cp dxcc-explorer.png ~/.local/share/icons/hicolor/256x256/apps/
+  cp dxcc-explorer.desktop ~/.local/share/applications/
+
+Club Log token: kept in the desktop's keyring (GNOME Keyring or KWallet, through
+the Secret Service). Without one it goes to a file in ~/.local/share/dxcc-explorer
+that only you can read.
